@@ -1,8 +1,8 @@
 Schmitt Síndicos Profissionais — página de tema livre
 
-- Estudante: Eric Schmitt de Oliveira — Turma DSEM25M1/M3
-- Unidade curricular: Programação de Aplicativos — Curso Técnico em Desenvolvimento de Sistemas
-- Tema: gestão condominial (empresa de síndicos profissionais)
+Estudante: Eric Schmitt de Oliveira — Turma DSEM25M1/M3
+Unidade curricular: Programação de Aplicativos — Curso Técnico em Desenvolvimento de Sistemas
+Tema: gestão condominial (empresa de síndicos profissionais)
 
 Descrição:
 Página única, responsiva, que apresenta os serviços de uma empresa de gestão condominial e traz um **simulador de taxa condominial**: o usuário informa despesas mensais, número de unidades e percentual de fundo de reserva, e a página calcula a taxa mensal por unidade. Telefone, e-mail e endereço são fictícios.
