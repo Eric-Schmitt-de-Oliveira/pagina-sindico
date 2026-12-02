@@ -1,9 +1,3 @@
-/* ==========================================================
-   style.css — Schmitt Síndicos Profissionais
-   Ideia visual: fachada de prédio (azul-ardósia) com janelas
-   acesas (amarelo). Abordagem mobile-first.
-   ========================================================== */
-
 /* 1. Variáveis: paleta e medidas usadas em toda a página */
 :root {
   --fachada: #23394d;   /* azul-ardósia: cor principal */
