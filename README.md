@@ -5,16 +5,16 @@ Unidade curricular: Programação de Aplicativos — Curso Técnico em Desenvolv
 Tema: gestão condominial (empresa de síndicos profissionais)
 
 Descrição:
-Página única, responsiva, que apresenta os serviços de uma empresa de gestão condominial e traz um **simulador de taxa condominial**: o usuário informa despesas mensais, número de unidades e percentual de fundo de reserva, e a página calcula a taxa mensal por unidade. Telefone, e-mail e endereço são fictícios.
+Página única, responsiva, que apresenta os serviços de uma empresa de gestão condominial e traz um simulador de taxa condominial: o usuário informa despesas mensais, número de unidades e percentual de fundo de reserva, e a página calcula a taxa mensal por unidade. Telefone, e-mail e endereço são fictícios.
 
 Como abrir:
 Baixe ou clone o repositório e abra `index.html` no navegador.
 
 Estrutura:
-- index.html — conteúdo (HTML semântico)
-- style.css — aparência e responsividade (comentado)
-- script.js` — validação, tratamento de erros e cálculo (comentado)
-- img/ — imagens
+- index.html — conteúdo 
+- style.css — aparência e responsividade
+- script.js — validação, tratamento de erros e cálculo 
+- img — imagens
 
  Regras de validação
 | Campo               | Regra |
@@ -24,10 +24,6 @@ Estrutura:
 
 Fórmula: taxa = despesas × (1 + reserva/100) ÷ unidades. Erros são lançados com `throw` e tratados em `try/catch`; a mensagem aparece junto do campo.
 
-Fontes consultadas
-- MDN Web Docs — https://developer.mozilla.org/pt-BR/
-- W3Schools — https://www.w3schools.com/
-- HTML Standard (WHATWG) — https://html.spec.whatwg.org/
 
 Uso de inteligência artificial
 Usei a IA claude, para me ajudar no javascript principalmente na parte de erros no caso para não enviar se estiver com a caixa vazia.
