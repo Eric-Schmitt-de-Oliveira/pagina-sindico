@@ -24,9 +24,14 @@ Baixe ou clone o repositório e abra `index.html` no navegador.
 
 ## Fórmula: taxa = despesas × (1 + reserva/100) ÷ unidades. Erros são lançados com `throw` e tratados em `try/catch`; a mensagem aparece junto do campo.
 
+##Fontes das imagens
+fachada-condominio -https://www.hacasa.com.br/para-comprar/porto-blumen/
+icone-custos -https://www.flaticon.com/br/icone-gratis/despesas_2719703
+icone-inventario -https://www.flaticon.com/br/icone-gratis/inventario_2897785
+icone-manutenção -https://www.flaticon.com/br/icone-gratis/manutencao_840127
 
 ## Uso de inteligência artificial
-Usei a IA claude, para me ajudar no javascript principalmente na parte de erros no caso para não enviar se estiver com a caixa vazia.
+Usei a IA claude, para me ajudar no javascript principalmente na parte de erros no caso para não enviar se estiver com a caixa vazia, é usei IA para remover as logos do condominio.
 
 ## Acessibilidade
 Idioma pt-BR, link para:Pular para o conteúdo, label em cada campo, alt nas imagens (vazio nas decorativas), erros com role="alert" e foco visível no teclado.
